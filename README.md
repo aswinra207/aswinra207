@@ -93,5 +93,5 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 <!-- Developer Coding Animation -->
 <div align="center">
-  <img src="https://media.giphy.com/media/QMHoU66sBXqqLqYvGO/giphy.gif" width="320" alt="Everything is Fine" />
+  <img src="https://media.giphy.com/media/11JTxkrmq4bGE0/giphy.gif" width="420" alt="Cyberpunk Vibe" />
 </div>
