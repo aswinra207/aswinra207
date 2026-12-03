@@ -93,7 +93,6 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 <!-- Realistic Glowing Brown Cat + Full-Width Wave Footer -->
 <div align="center">
-  <img src="./bye-cat.png" width="450" alt="Glowing Brown Cat Waving Bye with Paw Prints" />
-  <br />
+ 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
 </div>
