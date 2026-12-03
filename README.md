@@ -93,5 +93,5 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 <!-- Developer Coding Animation -->
 <div align="center">
-  <img src="https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif" width="420" alt="Nyan Cat" />
+  <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="350" alt="Dramatic Cat" />
 </div>
