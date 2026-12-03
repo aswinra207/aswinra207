@@ -93,5 +93,5 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 <!-- Developer Coding Animation -->
 <div align="center">
-  <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="350" alt="Dramatic Cat" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff007f,50:7928ca,100:00d4ff&height=120&section=footer&text=Powered%20by%20Coffee%20%26%20Cats%20%F0%9F%90%B1&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%" />
 </div>
