@@ -81,12 +81,7 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 ---
 
-### 📜 Certifications & Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=aswinra207&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswinra207&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+### 📜 Certifications
 
 - 🎓 **Meta Front-End Developer** — Coursera
 - 🍃 **AI Agents with MongoDB** — MongoDB
@@ -96,7 +91,7 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 ---
 
-<!-- Waving Cat Footer -->
+<!-- Developer Coding Animation -->
 <div align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="180" alt="Waving Cat" />
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="320" alt="Developer Coding" />
 </div>
