@@ -93,5 +93,5 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 <!-- Developer Coding Animation -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff007f,50:7928ca,100:00d4ff&height=120&section=footer&text=Powered%20by%20Coffee%20%26%20Cats%20%F0%9F%90%B1&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0f172a,50:6d28d9,100:ec4899&height=110&section=footer&text=Aswin%20R%20A%20%E2%80%A2%20%F0%9F%90%88%E2%80%8D%E2%AC%9B&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
 </div>
