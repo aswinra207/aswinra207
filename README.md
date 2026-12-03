@@ -91,7 +91,9 @@ Full-Stack Java Developer & B.Tech Artificial Intelligence and Data Science stud
 
 ---
 
-<!-- Developer Coding Animation -->
+<!-- Realistic Glowing Brown Cat + Full-Width Wave Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090b,50:0ea5e9,100:22d3ee&height=120&section=footer&text=Stay%20Curious%20%F0%9F%90%BE&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%" />
+  <img src="./bye-cat.png" width="240" alt="Glowing Brown Cat Waving Bye" />
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
 </div>
